@@ -1,10 +1,12 @@
-# Ray-tracing a Black Hole Image
-
-This is a project that I completed as apart of my minor in Physics coursework at Washington University in St. Louis for PHY 427: Computation Physics.
-
 <img width="1920" height="1080" alt="blackhole-1920x1080" src="https://github.com/user-attachments/assets/bf812a87-946f-4aad-b238-a5fb488546bb" />
 
-> Figure 4: Final high-resolution (1920x1080) black-hole rendering
+# Ray-tracing a Black Hole Image
+
+This is a project that I completed as a part of my Physics minor coursework (PHY 427 Computation Physics) at Washington University in St. Louis.
+
+The Boyer-Lindquist method used here provides a metric for the coordinates of a Schwarzschild black hole, and is the same method used to create the black holes in Interstellar:
+
+<img width="780" height="438" alt="image" src="https://github.com/user-attachments/assets/320b3b98-a85a-4918-91f8-3189838d7b52" />
 
 Most of the heavy computation is performed in C++. This part of the project has no dependencies outside of the standard library, so running it is pretty trivial.
 
